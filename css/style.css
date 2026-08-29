@@ -22,9 +22,6 @@
 html{
   scroll-behavior: smooth;
 }
-a{
-  target="_blank"
-}
 body {
   background: #fff;
 }
